@@ -16,6 +16,7 @@ Ping is a problem-solving platform that lets people flag and report issues in se
 
 - Reporters never get a reply or hear back so they stop reporting. 
 
+
 - Teams can’t see patterns, so the same problem keeps recurring. 
 
 - Students don’t know who to report to, so they say nothing. 
