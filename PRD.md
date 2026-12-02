@@ -14,6 +14,7 @@ Ping is a problem-solving platform that lets people flag and report issues in se
 
 - Issues get reported from a lot of channels (calls, whatsapp, emails, papers, in person) thereby creating an avenue for mistakes and ignoring some. 
 
+
 - Reporters never get a reply or hear back so they stop reporting. 
 
 
